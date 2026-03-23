@@ -1,0 +1,37 @@
+name: flower-classification
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  # Core Deep Learning
+  - python>=3.9
+  - pytorch::pytorch::=*=cuda*
+  - pytorch::torchvision
+  - pytorch::torchaudio
+  
+  # Data Processing
+  - numpy
+  - pandas
+  - scikit-learn
+  
+  # Visualization
+  - matplotlib
+  - seaborn
+  - pillow
+  
+  # Utilities
+  - tqdm
+  
+  # Jupyter
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  
+  # Development
+  - pip
+  
+  # Pip dependencies (if needed)
+  - pip:
+    - wandb
+    - tensorboard
